@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Student Notes Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1>Smart Student Notes Management System</h1>
+            <p>Organize your notes class-wise and subject-wise in one place</p>
+        </header>
+
+        <!-- Controls -->
+        <div class="controls">
+            <button id="addNoteBtn" class="btn-primary">+ Add Note</button>
+            <input type="text" id="searchInput" placeholder="Search by subject or title...">
+        </div>
+
+        <!-- Add Note Form -->
+        <div id="noteForm" class="note-form hidden">
+            <h3 id="formTitle">Add New Note</h3>
+            <input type="text" id="subject" placeholder="Subject Name" required>
+            <input type="text" id="className" placeholder="Class Name" required>
+            <input type="text" id="noteTitle" placeholder="Note Title" required>
+            <textarea id="noteContent" placeholder="Write your notes here..." required></textarea>
+            <div class="form-buttons">
+                <button id="saveNote" class="btn-primary">Save Note</button>
+                <button id="cancelNote" class="btn-secondary">Cancel</button>
+            </div>
+        </div>
+
+        <!-- Notes Display -->
+        <div id="notesContainer" class="notes-container">
+            <div id="noNotes" class="no-notes">
+                <p>No notes yet. Click "Add Note" to get started!</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
